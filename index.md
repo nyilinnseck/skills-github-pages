@@ -1,4 +1,3 @@
 ---
-title: Welcome to my blog!
-p: HELLOINGS
+title: Welcome to my blog! Helloings!
 ---
